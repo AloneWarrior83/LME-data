@@ -5,5 +5,5 @@ waiting=199
 forLoading=194
 BalanceCounter=96
 BalanceOmomi=108
-FinancialStatement=131
+FinancialStatement=132
 HajiNadir=32
