@@ -1,9 +1,9 @@
-LME_database=267
-WagonsWithWeight=271
+LME_database=268
+WagonsWithWeight=272
 trucks=85
-waiting=204
-forLoading=197
+waiting=205
+forLoading=198
 BalanceCounter=98
-BalanceOmomi=110
-FinancialStatement=136
-HajiNadir=34
+BalanceOmomi=111
+FinancialStatement=137
+HajiNadir=35
