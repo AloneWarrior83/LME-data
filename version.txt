@@ -6,4 +6,4 @@ forLoading=202
 BalanceCounter=102
 BalanceOmomi=115
 FinancialStatement=142
-HajiNadir=37
+HajiNadir=38
